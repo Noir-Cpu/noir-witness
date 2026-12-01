@@ -11,23 +11,23 @@
     "test:concurrency": "vitest run src/domain/cast.test.ts --disableConsoleIntercept"
   },
   "dependencies": {
-    "@better-auth/passkey": "^1.7.27",
+    "@better-auth/passkey": "^1.7.28",
     "@hono/zod-validator": "^0.9.1",
     "@noir/bulletin": "*",
     "@noir/db": "*",
-    "@sentry/cloudflare": "^11.16.0",
+    "@sentry/cloudflare": "^11.20.0",
     "@simplewebauthn/server": "^13.3.3",
     "better-auth": "^1.7.6",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.12",
+    "hono": "^4.13.23",
     "zod": "^4"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20241106.0",
     "@hono/node-server": "^2.1.11",
-    "fast-check": "^4.10.3",
+    "fast-check": "^4.11.0",
     "tsx": "^4.23.15",
-    "vitest": "^5.1.1",
-    "wrangler": "^4.166.0"
+    "vitest": "^5.1.2",
+    "wrangler": "^4.169.0"
   }
 }
