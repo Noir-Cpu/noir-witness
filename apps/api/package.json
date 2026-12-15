@@ -11,15 +11,15 @@
     "test:concurrency": "vitest run src/domain/cast.test.ts --disableConsoleIntercept"
   },
   "dependencies": {
-    "@better-auth/passkey": "^1.7.29",
+    "@better-auth/passkey": "^1.7.30",
     "@hono/zod-validator": "^0.9.1",
     "@noir/bulletin": "*",
     "@noir/db": "*",
-    "@sentry/cloudflare": "^11.23.0",
+    "@sentry/cloudflare": "^11.27.0",
     "@simplewebauthn/server": "^13.3.3",
     "better-auth": "^1.7.6",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.23",
+    "hono": "^4.13.26",
     "zod": "^4"
   },
   "devDependencies": {
@@ -28,6 +28,6 @@
     "fast-check": "^4.11.0",
     "tsx": "^4.23.15",
     "vitest": "^5.1.2",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.173.1"
   }
 }
